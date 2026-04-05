@@ -12,7 +12,7 @@ Car honks: Beep beep!
 ```
 
 ```java
-public class Solution {
+public class DrivingLauncherApp {
     public static void main(String[] args) {
         // Create a Car class object
         Car car = new Car();
